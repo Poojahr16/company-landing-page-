@@ -6,7 +6,7 @@ Roll Number: 2401010136
 Course: B.Tech CSE CORE  
 Course Name: Web Programming with Python and Javascript Lab  
 Course Code: SEC035  
-Submission Date:   
+Submission Date: 12.2.26  
 
 ## 📌 Project Overview  
 This project is a responsive Company Landing Page developed using HTML5 and CSS3.
@@ -40,7 +40,7 @@ The project focuses on semantic HTML structure, modern CSS styling, responsive d
 ## ⚙️ How to Run the Project  
 
 ### 1. Download or clone the repository  
-git clone https://github.com/priyanshu-krs/YOUR-REPOSITORY-NAME.git  
+git clone https://poojahr16.github.io/company-landing-page-/ 
 
 ### 2. Open the project folder  
 cd company_landing_page  
